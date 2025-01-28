@@ -1,9 +1,26 @@
-The BPDM development process operates in two-week sprints and can be tracked here:  
-[https://github.com/orgs/eclipse-tractusx/projects/21/views/1](https://github.com/orgs/eclipse-tractusx/projects/21/views/1)
+# Process
 
-Anyone can create a new issue in the BPDM repository but on this level the issues should be written for developers. Each issue on this level should be linked to a SIG release issue: https://github.com/eclipse-tractusx/sig-release/issues
+## BPDM Development Process  
 
-The process follows these stages:
+The BPDM development process operates in **two-week sprints** and can be tracked here:  
+[GitHub Project Board](https://github.com/orgs/eclipse-tractusx/projects/21/views/1)  
+
+### Creating Issues in BPDM  
+Anyone can create a new issue in the BPDM repository, but please note that issues at this level should be **developer-focused**.  
+Each BPDM issue should be linked to a **SIG release issue**:  
+[https://github.com/eclipse-tractusx/sig-release/issues](https://github.com/eclipse-tractusx/sig-release/issues)  
+
+### What is a SIG Release Issue?  
+A SIG release issue acts as the equivalent of a **Feature** in SCRUM.  
+
+### Why is the Linkage Important?  
+Linking BPDM issues to SIG release issues is helpful because it:  
+1. **Organizes Development Efforts** – Ensures all related development issues are collected and tracked.  
+2. **Manages Catena-X Releases** – Identifies which items should be included in an official release.  
+3. **Tracks Dependencies** – Helps to recognize dependencies between repositories, improving coordination.  
+
+
+The process in the BPDM project board [GitHub Project Board](https://github.com/orgs/eclipse-tractusx/projects/21/views/1) follows these stages:
 
 1. **NEW**: A new issue that has not yet been presented in the BPDM refinement meeting.  
    The person who creates the issue is responsible for guiding it to the "Refined" status.  
@@ -18,6 +35,13 @@ The process follows these stages:
 5. **In Review**: The issue has been fully developed and is being reviewed by others before merging.  
 
 6. **Done**: The issue is completed, merged, presented in the sprint review meeting, and then archived.  
+
+# Open Meeting:
+Refinement every Wednesday
+https://eclipse-tractusx.github.io/community/open-meetings
+
+
+
 
 
 
