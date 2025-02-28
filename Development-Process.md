@@ -41,7 +41,23 @@ Refinement every Wednesday
 https://eclipse-tractusx.github.io/community/open-meetings
 
 
+# Testing:
 
+## Test Cases for SIG Release Issues  
+SIG Release issues should include basic, easily understandable test cases.  
+
+## Business Requirements Testing  
+**Execution:** Conducted by the *Product Owner*, which in our case is the SIG Release issue owner.  
+
+**When?** During the E2E testing phase.  
+
+## BPDM Repository Issues  
+- The contributor is responsible for code-based test cases.  
+- If possible, automated tests should be written.  
+
+### Test Execution  
+- **Automated Tests:** Executed immediately after contribution.  
+- **Manual Tests:** The committer verifies the test before merging it into the main branch.  
 
 
 
